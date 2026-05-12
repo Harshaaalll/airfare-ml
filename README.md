@@ -259,5 +259,5 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 <p align="center">
-  <strong>Built with ❤️ by <a href="https://github.com/Harshaaalll">Harshal</a></strong>
+  <strong>Built by <a href="https://github.com/Harshaaalll">Harshal B</a></strong>
 </p>
