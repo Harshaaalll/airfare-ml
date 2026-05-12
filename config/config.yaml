@@ -1,0 +1,40 @@
+# ============================================================
+# AirFare-ML Configuration
+# ============================================================
+
+data:
+  raw_train_path: "data/Data_Train.xlsx"
+  raw_test_path: "data/Test_set.xlsx"
+  processed_path: "data/processed/"
+
+features:
+  target: "Price"
+  drop_columns:
+    - "Route"
+    - "Additional_Info"
+  categorical_columns:
+    - "Airline"
+    - "Source"
+    - "Destination"
+  ordinal_columns:
+    total_stops:
+      "non-stop": 0
+      "1 stop": 1
+      "2 stops": 2
+      "3 stops": 3
+      "4 stops": 4
+
+model:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
+  scoring: "neg_mean_absolute_error"
+
+output:
+  figures_dir: "outputs/figures/"
+  models_dir: "models/"
+  reports_dir: "outputs/reports/"
+
+optuna:
+  n_trials: 50
+  timeout: 600  # seconds
